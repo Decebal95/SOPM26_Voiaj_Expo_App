@@ -6,15 +6,20 @@ Aplicație mobilă dezvoltată în **React Native (Expo)** pentru planificarea c
 
 ## Echipa și împărțirea sarcinilor
 
-### Iordache Decebal-Andrei
-* **Arhitectura și navigarea aplicației:** Configurarea proiectului Expo, structura ecranelor, bara de navigare și comutarea între categoriile principale (`App.js`, `NavBar`, `TabSwitcher`).
-* **Căutare, validare și servicii de date:** Implementarea formularelor de căutare, validarea datelor introduse și integrarea surselor de date live/demonstrative (`SearchForm`, `api.js`, `demo.js`, `useCautare`).
-* **Filtrare și destinații surpriză:** Logica de sortare și filtrare a rezultatelor (preț maxim, zboruri directe) și funcționalitatea ruletei de destinații (`ResultList`, `SurpriseBanner`).
+### Iordache Decebal-Andrei — Logica aplicației și fluxul de căutare
+* **Arhitectura și navigarea:** configurarea proiectului Expo, structura ecranelor, bara de navigare și comutarea între categorii (`App.js`, `NavBar`, `TabSwitcher`, `SearchPage`).
+* **Căutare, validare și servicii de date:** formulare de căutare, validarea datelor și integrarea surselor live/demonstrative (`SearchForm`, `api.js`, `demo.js`, `useCautare`, `validare.js`, `destinatii.js`).
+* **Filtrare și destinații surpriză:** sortarea și filtrarea rezultatelor (preț maxim, zboruri directe) și ruleta de destinații (`ResultList`, `SurpriseBanner`, `NumarAnimat`).
+* **Utilitare comune:** `date.js`, `text.js`, `id.js`.
 
-### Iordache Cristian-Sebastian
-* **Interfață vizuală și teme dinamice:** Sistemul de palete cromatice adaptate fiecărei categorii (Zboruri, Cazări, Mașini), iconografia SVG și designul cardurilor de oferte (`TemaContext`, `ResultCard`, `Icons`).
-* **Sistemul de Favorite și stocare locală:** Salvarea ofertelor pe dispozitiv cu `AsyncStorage`, calculul bugetului estimat și gestionarea listei de favorite (`SalvateContext`, `SavedPage`, `useAsyncStorage`).
-* **Calculator valutar și componente auxiliare:** Conversia valutară în timp real pe baza cursului BCE (Frankfurter API), sistemul de notificări și pagina informativă (`CurrencyModal`, `useCursValutar`, `ToastContext`, `AboutPage`).
+### Iordache Cristian-Sebastian — Interfață, stocare și funcții auxiliare
+* **Interfață vizuală și teme dinamice:** paletele cromatice pe categorii (Zboruri, Cazări, Mașini), iconografia SVG și designul cardurilor (`theme.js`, `TemaContext`, `ResultCard`, `Icons`).
+* **Favorite și stocare locală:** salvarea ofertelor cu `AsyncStorage`, calculul bugetului estimat și lista de favorite (`SalvateContext`, `SavedPage`, `FavoriteButton`, `useAsyncStorage`).
+* **Calculator valutar și componente auxiliare:** conversie în timp real pe baza cursului BCE (Frankfurter API), notificări și pagina informativă (`CurrencyModal`, `useCursValutar`, `ToastContext`, `AboutPage`).
+
+### Flux de lucru Git
+* Fiecare membru lucrează pe propriul branch: `decebal/partea-1` și `cristian/partea-2`.
+* Modificările ajung în `main` prin Pull Request, după review reciproc.
 
 ---
 
@@ -44,3 +49,4 @@ npm install
 
 # 2. Pornirea serverului Expo
 npx expo start
+```
